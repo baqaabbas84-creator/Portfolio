@@ -147,6 +147,16 @@ export const PROJECTS = [
     liveUrl: '',
     accentGradient: 'from-violet-500/20 via-purple-500/10 to-transparent',
   },
+  {
+    id: 'portfolio',
+    title: 'Developer Portfolio',
+    description:
+      'A modern, responsive personal developer portfolio featuring Dark & Light mode, smooth Framer Motion animations, and an interactive contact workflow.',
+    techStack: ['React.js', 'Vite', 'Tailwind CSS', 'Framer Motion'],
+    githubUrl: 'https://github.com/baqaabbas84-creator/Portfolio',
+    liveUrl: '',
+    accentGradient: 'from-cyan-500/20 via-teal-500/10 to-transparent',
+  },
 ];
 
 export const EDUCATION = [
