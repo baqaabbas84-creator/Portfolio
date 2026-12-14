@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Briefcase, Award, Trophy, Sparkles, Code } from 'lucide-react';
+import { Briefcase, Award, Trophy, Sparkles, Code, ExternalLink } from 'lucide-react';
 import { ACHIEVEMENTS_CATEGORIES } from '../data/portfolioData';
 
 const ICON_MAP = {
@@ -49,9 +49,11 @@ export default function Achievements() {
                     <div className="w-10 h-10 rounded-xl bg-slate-800/80 border border-slate-700/70 flex items-center justify-center text-cyan-400">
                       <Icon className="w-5 h-5" />
                     </div>
-                    <span className="text-[11px] font-mono px-2.5 py-1 rounded-full bg-slate-800/90 text-slate-300 border border-slate-700/60">
-                      {item.status}
-                    </span>
+                    {item.status && (
+                      <span className="text-[11px] font-mono px-2.5 py-1 rounded-full bg-slate-800/90 text-slate-300 border border-slate-700/60">
+                        {item.status}
+                      </span>
+                    )}
                   </div>
                   <h3 className="text-lg font-display font-bold text-white mb-2">
                     {item.title}
@@ -59,6 +61,22 @@ export default function Achievements() {
                   <p className="text-sm text-slate-400 leading-relaxed">
                     {item.description}
                   </p>
+                  {item.links && item.links.length > 0 && (
+                    <div className="mt-4 flex flex-wrap gap-2">
+                      {item.links.map((link) => (
+                        <a
+                          key={link.label}
+                          href={link.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium bg-blue-600/15 hover:bg-blue-600/25 text-blue-300 border border-blue-500/30 transition-colors"
+                        >
+                          {link.label}
+                          <ExternalLink className="w-3 h-3" />
+                        </a>
+                      ))}
+                    </div>
+                  )}
                 </div>
               </motion.div>
             );

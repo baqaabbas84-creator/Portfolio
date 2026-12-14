@@ -169,35 +169,37 @@ export const ACHIEVEMENTS_CATEGORIES = [
     iconName: 'Briefcase',
     status: 'Seeking Opportunities',
     description:
-      'Open to software development and engineering internships. Add completed or upcoming internship details here.',
+      'Open to software development and engineering internships to apply full-stack and problem-solving skills.',
   },
   {
     title: 'Certifications',
     iconName: 'Award',
-    status: 'Placeholder — Editable',
     description:
-      'Add verified technical certifications (e.g., Java, Web Development, Cloud, or DSA courses) as you complete them.',
+      'Continuously earning verified certifications in Java, Web Development, and Data Structures & Algorithms.',
   },
   {
     title: 'Hackathons',
     iconName: 'Trophy',
-    status: 'Placeholder — Editable',
     description:
-      'Document hackathon participations, team projects, and problem statements tackled.',
+      'Building rapid prototypes and collaborating in team-based problem-solving events.',
   },
   {
     title: 'Technical Achievements',
     iconName: 'Sparkles',
-    status: 'Placeholder — Editable',
     description:
-      'Highlight notable project milestones, open-source contributions, or academic technical recognitions.',
+      'Built full-stack platforms including ResumeIQ and Kalasetu with modern web technologies.',
   },
   {
     title: 'Coding Profiles',
     iconName: 'Code',
-    status: 'Placeholder — Editable',
+    status: 'Active',
     description:
-      'Link your LeetCode, HackerRank, GeeksforGeeks, or CodeChef profiles once ready to share.',
+      'Practicing Data Structures, Algorithms, and problem-solving across competitive coding platforms.',
+    links: [
+      { label: 'LeetCode', url: 'https://leetcode.com/u/baqaabbas/' },
+      { label: 'GeeksforGeeks', url: 'https://www.geeksforgeeks.org/profile/2k24cs1g3xxp' },
+      { label: 'HackerRank', url: 'https://www.hackerrank.com/profile/2k24_cs1g_241421' },
+    ],
   },
 ];
 
