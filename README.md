@@ -1,16 +1,40 @@
-# React + Vite
+# Baqa Abbas | Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern, responsive personal developer portfolio built with **React.js**, **Vite**, **Tailwind CSS**, and **Framer Motion**.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Dark & Light Mode**: Smooth theme switcher persisted in `localStorage`.
+- **Responsive Design**: Optimized for mobile, tablet, and desktop viewports.
+- **Interactive Sections**:
+  - **Hero**: Introduction, quick CTAs, social links, and profile photo.
+  - **About**: Overview and core engineering mindset highlights.
+  - **Skills**: Categorized technical stack (Programming, Frontend, Backend, Database, Tools).
+  - **Projects**: Showcases **ResumeIQ** (with live demo & GitHub) and **Kalasetu** (with GitHub).
+  - **Education & Achievements**: Academic timeline (B.Tech CSE, PSIT Kanpur / AKTU) and milestone cards.
+  - **Contact**: Direct Email, Phone/WhatsApp, LinkedIn, GitHub cards, and an interactive contact form with instant WhatsApp/Email delivery.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend**: React.js, Vite, Tailwind CSS v4
+- **Animations**: Framer Motion
+- **Icons**: Lucide React
 
-## Expanding the Oxlint configuration
+## Run Locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```bash
+npm install
+npm run dev
+```
+
+## Build for Production
+
+```bash
+npm run build
+```
+
+## Contact
+
+- **Email**: [baqaabbas84@gmail.com](mailto:baqaabbas84@gmail.com)
+- **LinkedIn**: [Baqa Abbas](https://www.linkedin.com/in/baqa-abbas-77a8ba385/)
+- **GitHub**: [@baqaabbas84-creator](https://github.com/baqaabbas84-creator)
